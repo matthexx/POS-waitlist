@@ -3,3 +3,14 @@
 
 # This is a plain HTML site with no build step. Netlify Forms detects the
 # signup form in index.html during deployment.
+
+[[redirects]]
+  from = "/success.html"
+  to = "/success/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/success/"
+  to = "/success.html"
+  status = 200
