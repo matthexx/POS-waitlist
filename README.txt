@@ -10,4 +10,4 @@ Pricing: ₦25,000 waitlist enrolment; ₦35,000 public launch. Set and communic
 
 Testimonials: Four original WhatsApp screenshots appear in the auto-advancing carousel. Identifying details are blurred. Confirm publishing permissions before release.
 
-Founder proof: The two award and grant photos are in assets/founder-award-1.jpg and assets/founder-award-2.jpg.
+Founder proof: The Global Entrepreneurship Week Nigeria photo is in assets/founder-award-1.jpg. The transparent cutout overlay is in assets/founder-cutout.png.
